@@ -130,10 +130,27 @@ Collective intelligence provides users with a way to gain knowledge through coll
 |12|17 Oct (Wed) | Solution Prototyping Phase | Refine Prototype in preparation to showcase
 |13| 24 Oct (Wed)| Testing & Evaluation Phase|Showcase the latest iteration of the prototype|
 
-## 4.1 Research Phase
-## 	4.2 Requirement Phase# 
-## 	4.3 Design Phase 
-## 	4.4 Construction Phase 
+## 4.1 Project Planning & Research Phase
+This initial phase of the project is a combination of project Planning and research. As we form our team, we are also collating and analysing research that has been done in the domain. This phase explores the problem domain, looking into scholarly texts and research about the issue, discovering existing solutions that has been done before as well as planning the next steps to the project. This will give the group some insights on where a gap may be to create a potential solution in. Our team has already done this phase and have discovered various ways which people/organisations have tried to solve/mitigate it. 
+
+### Scholarly Research
+The scholarly research involved looking into published journals and research papers and getting a better understanding of the aspects of the domain that can assist in creating a solution. The individual and pair research which were done before our group formation which are in padlet and Zotero were analysed at this stage. This gave us an indication of the depth of the problem space and gave us a bit of insight on how we may approach it.
+
+### Users and Existing Solutions Research
+After getting a better understanding of the problem domain, research on what solutions are already out there is done. This includes but is not limited to: mobile apps, games, government legislations and habit forming solutions. This is to determine where there are any gaps in the space for us to design a solution to.
+
+> Our next phases will be run similar to the agile scrum methodology. The solution prototyping and testing will be an iterative process which will enable us to gather more information in preparing for a final prototype solution as well as improve upon any features that might be needed for the final prototype. Two sprints will be done, with 2 weeks per sprint and a standup update at the end of each sprint.
+
+## Solution Prototyping Phase
+This phase involves actually working on the prototype and designing according to the user’s requirement as well as to answer our research questions. The initial prototype will be a low-fidelity paper prototype to test basic features of the app. This will be iterated a few times before upscaling and using Adobe XD for a more detailed mockups and wireframes. After getting feedback, the prototype will evolve and change according to feedback, but with the research questions also in mind. The next prototype will be an improved version of the digital prototype with more enhancements and features to test. The final prototype our team will deliver a high fidelity proof-of-concept prototype which will have features that are functional and tested as well as simulated aspects.
+
+
+## Testing & Evaluation Phase
+Testing and Evaluation will also be done iteratively, in conjunction with the solution and prototype phase. This will involved reaching out to our target users and getting them to test our app (may involve approaching people from shopping centres that brings their own shopping bags). There a few methodologies which we will be using for this phase:
+
+### Moderated Usability Testing
+In the first sprint, we will do Usability Testing which will involve users directly interacting with our prototype with the team moderating to observe how hard or how easy it is to use the solution. they navigate, interact  and use it. This is specially useful as we are still in the design space and we can gather baseline data by watching participant’s reactions early on the project. By doing moderated tests we can detect potential issues which can save us development time later on the project.
+
 # 5.0 Resources
 # 6.0 Tags
 
