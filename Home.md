@@ -134,7 +134,9 @@ Testing and Evaluation will also be done iteratively, in conjunction with the so
 ### Moderated Usability Testing
 In the first sprint, we will do Usability Testing which will involve users directly interacting with our prototype with the team moderating to observe how hard or how easy it is to use the solution. they navigate, interact and use it. This is especially useful as we are still in the design space and we can gather baseline data by watching the participant’s reactions early on the project. By doing moderated tests we can detect potential issues which can save us development time later on the project.
 
-# 5.0 Team 
+# 5.0 Team Communications
+Team communication will be through the Facebook group, which all group members have access to. Any absences should be communicated to the rest of the team. 
+Team members are expected to check all communication sources every day for any updates or breakthroughs within a day. In order to manage team tasks, Google Drive will be used. Using Google Drive, all team members will also be able to view updates and understand the progress of the project.  
 ## Members
 **Cyrill Bien Austria Belardo** 
 * Program of Study: Bachelor of Business Management and Information Technology
