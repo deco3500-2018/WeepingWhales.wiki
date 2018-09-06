@@ -6,7 +6,7 @@ This year in July, the Queensland government just enacted the plastic bag ban. P
 
 According to our research, feedbacks on effort and positive encouragement can be effective in behavioural change. Therefore, our team aims to discover whether visualizing people’s contribution to environmental protection helps motivate them to reduce plastic bag usage and encourage them to use reusable bags. With this major research question in mind and through developing a prototype, our team also aims to explore questions such as what kind of visualization works better on people? For instance, is it more effective to show the numbers of plastic bags they avoided using per day, or is it visualizing the changes on the environment due to their behaviour of not using plastic bags more effective? We would also want to find out what kind of impacts people care more about. Is it the dead turtles or the destroyed landscape that people care more about? These are all questions our team has to try to answer in order to determine what feedbacks would be more effective in fostering people’s pro-environmental attitude, specifically on plastic bag usage. By the end of this semester, our team aims to develop a prototype that incorporates these elements and results of our findings.
 
-### Therefore, out research statement is: 
+### Therefore, our research statement is: 
 
 > Does the visualization of personal contribution to the environment help motivate people to help reduce plastic bag usage?
 
