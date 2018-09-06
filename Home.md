@@ -149,8 +149,18 @@ This phase involves actually working on the prototype and designing according to
 Testing and Evaluation will also be done iteratively, in conjunction with the solution and prototype phase. This will involved reaching out to our target users and getting them to test our app (may involve approaching people from shopping centres that brings their own shopping bags). There a few methodologies which we will be using for this phase:
 
 ### Moderated Usability Testing
-In the first sprint, we will do Usability Testing which will involve users directly interacting with our prototype with the team moderating to observe how hard or how easy it is to use the solution. they navigate, interact  and use it. This is specially useful as we are still in the design space and we can gather baseline data by watching participant’s reactions early on the project. By doing moderated tests we can detect potential issues which can save us development time later on the project.
+In the first sprint, we will do Usability Testing which will involve users directly interacting with our prototype with the team moderating to observe how hard or how easy it is to use the solution. they navigate, interact and use it. This is especially useful as we are still in the design space and we can gather baseline data by watching the participant’s reactions early on the project. By doing moderated tests we can detect potential issues which can save us development time later on the project.
 
-# 5.0 Resources
+# 5.0 Team 
+## Members
+### Cyrill Bien Austria Belardo 
+Program of Study: Bachelor of Business Management and Information Technology
+Email Address: cyrill.belardo@outlook.com
+Strengths: Curious, organised and always keen to learn new things and take on any task.
+Learning Goals: 
+I want to discover ways which technology can impact society in a positive and persuasive manner, 
+But also how businesses influence their community/ies and
+improve on my communication and presentation skills
+
 # 6.0 Tags
 
