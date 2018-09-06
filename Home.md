@@ -28,7 +28,7 @@ Welcome to the dyingpolarbears wiki!
 |11| 10 Oct (Wed) | Testing & Evaluation Phase | Stand-up / Progress Update Presentation |
 |12| 16 Oct(Tue) | Solution Prototyping Phase | Improve upon the prototype with the test results|
 |12|17 Oct (Wed) | Solution Prototyping Phase | Refine Prototype in preparation to showcase
-|13| 24 Oct(Wed)| Showcase the lastest iteration of the prototype
+|13| 24 Oct(Wed)| Testing & Evaluation Phase|Showcase the latest iteration of the prototype|
 
 ## 4.1 Research Phase
 ## 	4.2 Requirement Phase# 
