@@ -30,7 +30,7 @@ Potential research on:
 # 2.0 Domain/Problem Space
 Identify and describe the domain will you be working in and the problem space will you be exploring. Support and illustrate your description with sources and insights from the combined domain research and any relevant additional sources.
 
-## Domain/Problem Space Background
+### Domain/Problem Space Background
 
 Each year, the consumption of single-use plastic bag is one trillion which is equivalent to using 2 million in a minute. (reference) To degrade plastic bags, it can take up to 15 - 1000 years (Li et al., 2016).  They usually break down into small pieces and slowly degrade depending on the environmental condition.   However, the exact time to sufficiently degrades the plastic is still unclear. 
 Research has noted that plastic pollution is having a severe harmful impact on marine life, especially turtles and seabirds( Law, 2017). Marine debris, mainly plastics is harmful to a range of wildlife. As suggested by the research scientists working in CSIRO, Hardesty at al. (2014), found out that approximately 100,000 mammals and 1 million seabirds died each year because of plastic waste.  This is because most animals mistook the plastic as food like jellyfish.  The problem can be even worse around the southern hemisphere regions near New Zealand and Australia where there is a great number of species (The Guardian, 2015). It is estimated that by 2050, there will be more plastic than fish in the ocean (Neufeld, 2016).  As the problem is getting worse, there is an urgent need for designing sustainable mechanism is protecting the environment and the marine life.  
@@ -38,25 +38,59 @@ Research has noted that plastic pollution is having a severe harmful impact on m
 Recently, Queensland has started the plastic bag ban on 1 July 2018 ( Queensland Government, 2018a).  While other cities in Australia and many countries have been doing this for years, some people feel angry about the ban and abuse the staff in Coles and Woolworths (Brook, 2018). Some even thought that the supermarkets are doing this for profit selling the reusable bags (Chung, 2018).  
 There are different reasons why the ban backfires.  A study conducted in Malaysia looking at the plastic bag ban in the university have found that people experience psychological discomfort including unease and anger towards the ban (Mustafa & Yusoff, 2011).  This is mainly due to a lack of freedom of choice.  When people is not given a choice, but instead being forced to do something, they will lack the motivation (Ryan & Deci, 2000) in continuing the behaviour and may even lead to a boomerang effect. Besides, people are often unaware of the aversive effect of plastic and don’t have sufficient knowledge of the environment (Zhu, 2011).  However, knowledge alone is insufficient to motivate long-term behaviour.  Solving environmental issues require human effort.
 
-## Human Nature
+### Human Nature
 To change human behaviour, we need to understand the human nature. From the view of psychological egoism, human does everything for self-interest and is always motivated by the desire for one’s own welfare (Slote, 1964). Pro-environmental behaviour is a kind of altruistic behaviour which is contradicted to satisfying self-interest.  Making people reduce the usage of plastic bag is challenging. People resist changes in lifestyle because it requires them to cut back from the comfort of life and make a sacrifice to their self-interest, pleasure and convenience. No man do anything solely for the benefits of others without having personal motives (Nietzche, 1996). However, this does not mean that people do not care about others, but it’s simply that we consider for our self-interest first.  This is nothing wrong with doing things for our self-interest because that is how we are.  This is just the human nature.
 
-## Motivation
+### Motivation
 This leads us to the central problem, the issue of motivation and persuasion. According to broaden-and-build theory, experiencing positive emotion can expand people’s thought action repertoire which will lead to higher acceptance and consideration of new behaviour (Fredrickson, 2001). It is evidenced that people will be more likely to engage in pro-environmental behaviour if there are behavioural incentives like social desirability and perceived positive feedback (Fishbein & Ajzen, 1980).  Motivation is also largely influenced by values especially those in our immediate social network including family and friends (Fuhrer, 1995). 
 
-## Visualization
+### Visualization
 We also discover a problem with visibility.  People’s effort and contribution cannot be seen and this makes it hard for them to feel motivated. From this, we started looking at research that study visualisation.  Data visualisation has been showed to have a powerful persuasive effect in term of behaviour change(Pandey, 2014).  Data tracking and visualisation are proved to be effective in persuading behaviour change.  Specifically, graphical information is more effective compared to textual information.  Providing real-time feedback on a person’s action can increase environmental awareness and pro-environmental behaviour (Holmes, 2007).  Therefore, we would like to look at how visualisation and what kind of data work best in encouraging pro-environmental behaviour change. 
 
-## Importance of feedback: habitual behavior change
+### Importance of feedback: habitual behavior change
 Relying on stores providing plastic bags has become people’s habit. Bringing their own reusable bag is more inconvenient because people are not used to bringing one. To understand how such behavior could potentially be changed, we did some research on habitual behavior. Hermsen et al.’s (2016) article, “Using feedback through digital technology to disrupt and change habitual behavior: A critical review of current literature,” reviews other research articles’ findings on methods that are effective in changing human habits. One critical finding is that feedbacks seem to be an effective factor in persuading people to change their habits. Positive feedbacks and reflection on personal progress seem to motivate people to make changes. Also, the article points out that the feedback mechanism works even better when there is a set behavior goal. However, this article did not specifically discuss what kinds of feedbacks people are more motivated by, and the context does not specifically target behavior related to environmental concerns, so it is also our team’s goal to find out what kind of feedbacks should be provided to people who make effort and to reduce the usage of plastic bags, as well as what feedbacks would change their attitude about plastic bags.
 
-## Factors that drive people to use plastic bags
+### Factors that drive people to use plastic bags
 Our team also looked at the factors that influence people’s decision on using plastic bags. Sun et
 al.’s (2017) article, “Understanding consumer’s intention to use plastic bags: using an extended theory of planned behaviour model,” indicates that convenience and ethical beliefs are the two factors that have greater effects on the consumers. Other factors that are also significant were environmental concerns, attitude, and social pressure. What we found interesting was that the authors point out, “when individuals hold positive attitude towards using plastic bags and think that using plastic bags is valuable and convenient, they will form intention to use plastic bags. In contrast, when individuals hold negative attitude towards using plastic bags, they are unlikely to use them.” This explains the importance of people’s attitude and perception regarding environmental issues, which they influence the actions they take. Other factors such as environmental concerns and social pressure also help us think of the different options we have when designing feedbacks.
 
-# 3.0 Team/ Communications
-## 3.1. Team
-## 3.2  SCORE Analysis 
+# 3.0. Aims & Audience 
+
+### People who are unaware of the impact of plastic use:
+We are targeting people who don’t have any knowledge about the negative effects of using plastic bags. These people are the main group of people, who continue to use plastic bags more than others and feel no guilt for such behaviour. It is because this group of people have not been exposed to knowledge of environmental protection and do not have awareness of impacts of plastic waste. Once they are aware of the negative effects of plastic bag usage, they may refuse or reduce using plastic bags, and their awareness may even affect their behaviour of dealing with other plastic products.
+
+### People who are aware of the impact but are unwilling to take actions:
+We are also targeting people who have some knowledge in the effects of using plastic bags but are not taking actions to reduce the usage. Many people are aware that plastic bags cause damage to our nature, but the convenience makes it difficult for them to get rid of such habit. This means that it is not that these people do not care about the environment, but rather that they lack the motivation to change their habit. Thus, our target audience is also these people who somehow care about the environment but needs the encouragement and incentive to take actions.
+
+# 3.1 Design Opportunity
+## Concept Map
+
+## Existing solutions
+### Artivist 
+This project demonstrates that displaying real time videos of environmental change to people helps raise environmental awareness. However, whether it drives behavioral change is not proved.
+
+### Plastic bag ban in China / AU
+Chinese and  Australian government forbid offering customers free plastic bags and instead customers are asked to pay for plastic bags if they have to use plastic bags.
+
+### ALDI 
+ALDI is a local supermarket in Australia that never provides plastic bags. Customers never complain about it because they don't have the expectation of being provided with plastic bags. This supermarket helps create a norm and nurture a habit where consumers bring their own bags.
+
+### Oroeco
+Oroeco is a mobile application that rewards user with points when user use reusable bags. 
+
+### Footprint calculator
+http://www.footprintcalculator.org/
+This is a survey that ask people on their daily behavior which will be related to the environment and carbon footprint.  After completing the survey, results will show user the number of  planets that is needed if everyone is doing the same thing as the user. 
+
+
+### Normative message
+It is noted in a study that using personal and injunctive normative message is effective in encouraging shoppers to user few plastic bags. ( De Groot et al., 2013). 				
+			
+
+### Shopping Bag Reminder Apps
+(Eg. Green Elephant)
+This type of application aims to remind people of their reusable shopping bags. Users need to set their preference location for the reminder first, then the app will alert a message to remind users once users get close to their pre-set locations.
+
 # 4.0 Plan of Work
 
 | Week |   Dates        |      Phase                       |          Description          |
