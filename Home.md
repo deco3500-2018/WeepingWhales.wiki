@@ -91,6 +91,24 @@ It is noted in a study that using personal and injunctive normative message is e
 (Eg. Green Elephant)
 This type of application aims to remind people of their reusable shopping bags. Users need to set their preference location for the reminder first, then the app will alert a message to remind users once users get close to their pre-set locations.
 
+## 3.3 Areas of Social & Mobile Computing
+
+
+### Positive Reinforcement
+Positive reinforcement as a way to influence people to continue positive behaviour. By designing a solution which can trigger the user’s “gut” instinct, we are aiming to retain their attention and continuously use the app.
+
+### Environmental Awareness
+Collecting latest and real news to show users and help arouse their environmental protection awareness. This can potentially influence their behaviour to bringing shopping bags.
+
+### Social Interactivity/Desirability
+There will be some elements of social interactivity in prototyping a possible solution. Users will be able to see their own results as well as their friends and can be influenced to do better by having a healthier economic footprint and as a result feel that social desirability.
+
+### Portability
+There is an idea where users will reminded to bring a plastic bag before leaving the house. As this will be using the user’s actual location it will be essential to have internet connectivity so that the app/solution can remind the user subtly.   
+
+### Collective Intelligence
+Collective intelligence provides users with a way to gain knowledge through collective efforts in a social interactive environment. One of the areas we will be exploring in regards to changing people’s behaviour towards using single use plastic bags is visualising the collective results of the community’s use.
+
 # 4.0 Plan of Work
 
 | Week |   Dates        |      Phase                       |          Description          |
