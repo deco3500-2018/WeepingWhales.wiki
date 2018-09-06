@@ -64,7 +64,7 @@ We are also targeting people who have some knowledge in the effects of using pla
 
 # 3.1 Design Opportunity
 ## Concept Map
-
+![Concept Map](https://github.com/deco3500-2018/WeepingWhales/blob/master/concept%20map.png)
 ## Existing solutions
 ### Artivist 
 This project demonstrates that displaying real time videos of environmental change to people helps raise environmental awareness. However, whether it drives behavioral change is not proved.
