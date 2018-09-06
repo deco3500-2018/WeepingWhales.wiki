@@ -153,14 +153,43 @@ In the first sprint, we will do Usability Testing which will involve users direc
 
 # 5.0 Team 
 ## Members
-### Cyrill Bien Austria Belardo 
+**Cyrill Bien Austria Belardo** 
 Program of Study: Bachelor of Business Management and Information Technology
 Email Address: cyrill.belardo@outlook.com
 Strengths: Curious, organised and always keen to learn new things and take on any task.
 Learning Goals: 
-I want to discover ways which technology can impact society in a positive and persuasive manner, 
-But also how businesses influence their community/ies and
-improve on my communication and presentation skills
+* I want to discover ways which technology can impact society in a positive and persuasive manner, 
+* But also how businesses influence their community/ies and
+* improve on my communication and presentation skills
+
+**Chia Shin Shen (Nicole)**
+Program of Study: Master of Interaction Design
+Email Address: c.shen@uqconnect.edu.au
+Strengths: self-motivated, passionate about design, responsible
+Learning Objectives: 
+* Gain a deeper understanding of how human behaviour can be changed when it comes to environmental issues
+* Improve on design skills and learn new skills
+* Improve problem-solving skills
+
+**Chi Iao Chan (Christy)**
+Program of Study: Master of Interaction Design
+Email Address: chiiao.chan@uqconnect.edu.au
+Strengths: Strong in graphic design, good in UI/UX design, proactive, good team spirit, responsible
+Learning Objectives : 
+* Interested in learning and designing technology that can bring a positive influence on human behaviour and thoughts
+* Keen to learn any new skills that can help the team
+* Hope to improve my programming skills
+
+**Jiahuan Li (Jasmin)**
+Program of Study: Master of Interaction Design
+Email Address: jiahuan.li@uqconnect.edu.au
+Strengths and Learning Objectives: 
+Strength at discovering use cases and UX design
+* Hope to polish up graphic design skills
+* Hope to improve coding skills
+* Want to improve communication and presentation skills
+
 
 # 6.0 Tags
+Plastic bag ban, persuasive technology, environmental issues 
 
