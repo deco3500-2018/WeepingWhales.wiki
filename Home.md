@@ -10,23 +10,6 @@ According to our research, feedbacks on effort and positive encouragement can be
 
 > Does the visualization of personal contribution to the environment help motivate people to help reduce plastic bag usage?
 
-
-Potential research on:
-* What kind of feedbacks for their contribution? (words, images...etc) and which might work better?
-    * From the perspective of environment: how I am affecting the environment? how the environment is changing because of my effort?
-    * From the perspective of people: how many plastic bags have I avoided using today? how many times have I remembered to bring my own reusable bag? 
-    * From the perspective of society: pro-environmental attitude, ethical beliefs, change in my social role, my image of being pro-environmental, collaborative effort (e.g. your community/ people around you are using reusable bags on a regular basis...etc)
-* What kind of visualization? (e.g. numbers of plastic bags avoided using, numbers of turtles saved, rate of dissolving)
-* Are feedbacks enough? or other visible rewards should be included?
-* Of all the effects, what do people care the most? (this can be used for feedbacks) --> we can also learn how much people know about the effects of plastic bag usage (article)
-    * Marine life: drying turtles, dying whales
-    * Clogged sewage system
-    * Aesthetic: pictures of sceneries damaged by the plastic? visualizing the future earth
-    * Health: natural landscapes help us recover faster
-    * Economics: government spent a lot of money on cleaning up plastic waste (and we're paying for it)
-    * Slow dissolving rate, and in fact plastics don't completely biodegrade 
-
-
 # 2.0 Domain/Problem Space
 Identify and describe the domain will you be working in and the problem space will you be exploring. Support and illustrate your description with sources and insights from the combined domain research and any relevant additional sources.
 
