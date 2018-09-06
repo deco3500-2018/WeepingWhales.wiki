@@ -1,4 +1,4 @@
-Welcome to the dyingpolarbears wiki!
+Welcome to the Weeping Whales wiki! We used to be called DyingPolarBears ;)
 
 # 1.0 Introduction
 
