@@ -189,6 +189,8 @@ Strength at discovering use cases and UX design
 * Hope to improve coding skills
 * Want to improve communication and presentation skills
 
+![](https://raw.githubusercontent.com/deco3500-2018/WeepingWhales/master/score.png)
+
 
 # 6.0 Tags
 Plastic bag ban, persuasive technology, environmental issues 
