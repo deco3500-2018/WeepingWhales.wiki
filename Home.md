@@ -81,16 +81,16 @@ This type of application aims to remind people of their reusable shopping bags. 
 Positive reinforcement as a way to influence people to continue positive behaviour. By designing a solution which can trigger the user’s “gut” instinct, we are aiming to retain their attention and continuously use the app.
 
 ### Environmental Awareness
-Collecting latest and real news to show users and help arouse their environmental protection awareness. This can potentially influence their behaviour to bringing shopping bags.
+Educating users with the impacts of plastic bags by portraying facts or real news in an engaging way that will help arouse their environmental protection awareness. This can potentially influence the users to behave in a pro-environmental manner.
 
 ### Social Interactivity/Desirability
-There will be some elements of social interactivity in prototyping a possible solution. Users will be able to see their own results as well as their friends and can be influenced to do better by having a healthier economic footprint and as a result feel that social desirability.
+There will be some elements of social interactivity in prototyping a possible solution. Users will be able to see their own contribution as well as their friends' and can be influenced to do better by having a healthier economic footprint and as a result feel that social desirability.
 
 ### Portability
-There is an idea where users will reminded to bring a plastic bag before leaving the house. As this will be using the user’s actual location it will be essential to have internet connectivity so that the app/solution can remind the user subtly.   
+A potential idea would be where users will reminded to bring a plastic bag before leaving the house in order to nurture such habit. As this will be using the user’s actual location it will be essential to have internet connectivity so that the app/solution can remind the user subtly.   
 
 ### Collective Intelligence
-Collective intelligence provides users with a way to gain knowledge through collective efforts in a social interactive environment. One of the areas we will be exploring in regards to changing people’s behaviour towards using single use plastic bags is visualising the collective results of the community’s use.
+Collective intelligence provides users with a way to gain knowledge through collective efforts in a social interactive environment. One of the areas we will be exploring in regards to changing people’s behaviour towards using single use plastic bags is visualising the collective contribution to the environment.
 
 # 4.0 Plan of Work
 
