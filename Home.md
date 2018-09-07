@@ -11,7 +11,6 @@ According to our research, feedbacks on effort and positive encouragement can be
 > Does the visualization of personal contribution to the environment help motivate people to help reduce plastic bag usage?
 
 # 2.0 Domain/Problem Space
-Identify and describe the domain will you be working in and the problem space will you be exploring. Support and illustrate your description with sources and insights from the combined domain research and any relevant additional sources.
 
 ### Domain/Problem Space Background
 
