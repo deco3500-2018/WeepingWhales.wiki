@@ -20,7 +20,7 @@ Research has noted that plastic pollution is having a severe harmful impact on m
 
 Recently, Queensland has started the plastic bag ban on 1 July 2018 ( Queensland Government, 2018a).  While other cities in Australia and many countries have been doing this for years, some people feel angry about the ban and abuse the staff in Coles and Woolworths (Brook, 2018). Some even thought that the supermarkets are doing this for profit selling the reusable bags (Chung, 2018).  
 
-###Factors that drive people to use plastic bags
+### Factors that drive people to use plastic bags
 Our team also looked at the factors that influence people’s decision on using plastic bags. Sun et
 al.’s (2017) article, “Understanding consumer’s intention to use plastic bags: using an extended theory of planned behaviour model,” indicates that convenience and ethical beliefs are the two factors that have greater effects on the consumers. Other factors that are also significant were environmental concerns, attitude, and social pressure. What we found interesting was that the authors point out, “when individuals hold positive attitude towards using plastic bags and think that using plastic bags is valuable and convenient, they will form intention to use plastic bags. In contrast, when individuals hold negative attitude towards using plastic bags, they are unlikely to use them.” This explains the importance of people’s attitude and perception regarding environmental issues, which they influence the actions they take. 
 
