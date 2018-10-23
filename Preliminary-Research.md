@@ -36,6 +36,8 @@ In looking at designing persuasive technology, we also studied the chapter writt
 Finally, we also reviewed the emotional design by Don Norman.  According to Don Norman, attractive design can help broaden people’s mind and lead to more creativity and open-minded.  Environmental behaviour is a serious issue, if we can present it in a visually attractive way, we can potentially lead to better user experience and perception of such problem which in turn persuade people more in engaging in such behaviour. 
 
 
+
+
 References
 
 Bissing-Olson, M. J., Fielding, K. S., & Iyer, A. (2016). Experiences of pride, not guilt, predict pro-environmental behavior when pro-environmental descriptive norms are more positive. Journal of Environmental Psychology, 45, 145-153.
