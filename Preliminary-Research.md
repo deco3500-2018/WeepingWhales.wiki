@@ -23,20 +23,21 @@ With the direction of data visualisation, we came up with the idea of building a
 
 According to the interviews we did to understand users’ perceptions of using plastic bags, many of them did not believe that personal effort of not using plastic bags can make any changes to the environment. Therefore, we reconsider the research question of visualising personal contribution. In the paper “Collective Awareness Platforms: Engines for Sustainability and Ethics”, Sestini (2012) discussed the significance of building collective intelligence and awareness through Internet networking to influence decision-making and behaviour to promote sustainability. The article provided insight on social connectivity to reduce sustainability issue by outlining how collective knowledge can be built through the Internet with today’s technology.  This article strengthens our understanding of the concept of collective awareness and shed lights on how visualising collective awareness may potentially encourage an individual’s participation in collective effort.
 
-Interactive Installation
+### Interactive Installation
+
 We moved on to looking at reviews of interactive installation since a static one may not work. A study suggested that a playful interactive installation is effective in involving, educating, and changing people’s environmental behaviour (Gardeli et al., 2017).  An article supported the effectiveness of interactive installation and games in promoting and raising awareness of environmental issues.  The articles presented a total of eight projects with two digital games and six interactive installations designed and developed by students for a campaign under the theme of “week without plastic bags”.  The authors mentioned that gamification and playfulness has a more significant impact on motivation compared to static installations that only display a message. Besides, according to procedural rhetoric model, a model of persuasion, through using a simulation of game elements based the abstraction of the physical world, the effect of the action in the game can be linked to and directly connected to a real-world situation and behaviour (Oinas-kukkonen & Harjumaa, 2009)  This, in turn, increase the persuasiveness of such action. Presenting information with interactive installation is proved to be a fun way help raise people awareness, engage them in understanding the issue and promote discussion around the problem.  This, in turn, helps persuade and motivate people in participating in pro-environmental behaviour in real life.  
 
+### Persuasive technology
 
-
-Persuasive technology
 In looking at designing persuasive technology, we also studied the chapter written by B.J Fogg (2002) which presented how different social cues can increase the persuasiveness of technology.  One of the social cues is language. Wordings of the message can matter.  Positive feedback especially praise has a powerful effect in reinforcing behaviour change. Even though the praise is not from a real human but a computer system, it can make people feel good and engage them. Besides, another article also studied the effect of the emotion of pride and guilt in influencing people’s pro-environmental behaviour (Bissing-Olson et al., 2016).  When people perceive their behaviour to be socially valued, they will be more likely to experience a sense of pride which further motivate them to continue such behaviour.  However, studies also showed that when people feel guilty of their behaviour, they will be more likely to make a change(Mallett et al., 2013; Tangney et al., 2002; Tangney et al., 2007). It is insightful that both negative or positive messages is able to motivate behaviour change. We can try different language use when conducting user testing.
 
+### Emotional Design
 
-Emotional Design
 Finally, we also reviewed the emotional design by Don Norman.  According to Don Norman, attractive design can help broaden people’s mind and lead to more creativity and open-minded.  Environmental behaviour is a serious issue, if we can present it in a visually attractive way, we can potentially lead to better user experience and perception of such problem which in turn persuade people more in engaging in such behaviour. 
 
 
 References
+
 Bissing-Olson, M. J., Fielding, K. S., & Iyer, A. (2016). Experiences of pride, not guilt, predict pro-environmental behavior when pro-environmental descriptive norms are more positive. Journal of Environmental Psychology, 45, 145-153.
 
 Fogg, B. J. (2002). Persuasive technology: using computers to change what we think and do. Ubiquity, 2002(December), 5.
