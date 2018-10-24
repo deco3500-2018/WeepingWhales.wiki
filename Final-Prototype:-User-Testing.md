@@ -9,11 +9,11 @@ As our interactive installation is a two-player game, testing two users at the s
 
 After the user testings, we asked the users a few interview questions to get some insights. The questions are as below:
 
-To what extend would the interactive game provoke your interest if it were located in a public space?
-In one sentence, tell me what this interactive installation is telling?
-What is the most impressive feature of this interactive installation?
-How effective do you think this installation will raise people’s awareness of plastic bag impacts?
-How effective do you think this installation will persuade people to reduce the usage of plastic bags?
+1. To what extend would the interactive game provoke your interest if it were located in a public space?
+2. In one sentence, tell me what this interactive installation is telling?
+3. What is the most impressive feature of this interactive installation?
+4. How effective do you think this installation will raise people’s awareness of plastic bag impacts?
+5. How effective do you think this installation will persuade people to reduce the usage of plastic bags?
 
 
 **Results**
