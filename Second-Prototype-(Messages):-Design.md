@@ -13,3 +13,7 @@ A total of 8 participants were recruited. Each testing session lasted for 15 min
 
 Below are the PowerPoint slides we showed to the participants:
 ![](https://github.com/deco3500-2018/WeepingWhales/blob/master/Screen%20Shot%202018-10-24%20at%209.22.16%20PM.png)
+![](https://github.com/deco3500-2018/WeepingWhales/blob/master/Screen%20Shot%202018-10-24%20at%209.23.17%20PM.png)
+![](https://github.com/deco3500-2018/WeepingWhales/blob/master/Screen%20Shot%202018-10-24%20at%209.23.34%20PM.png)
+![]( https://github.com/deco3500-2018/WeepingWhales/blob/master/Screen%20Shot%202018-10-24%20at%209.23.54%20PM.png)
+![](https://github.com/deco3500-2018/WeepingWhales/blob/master/Screen%20Shot%202018-10-24%20at%209.24.51%20PM.png)
