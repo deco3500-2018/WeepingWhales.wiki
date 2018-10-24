@@ -12,10 +12,3 @@ Below are the 5 messages included:
 A total of 8 participants were recruited. Each testing session lasted for 15 minutes.
 
 Below are the PowerPoint slides we showed to the participants:
-
-![](WeepingWhales/Screen Shot 2018-10-24 at 9.22.16 PM.png)
-
-![](WeepingWhales/Screen Shot 2018-10-24 at 9.23.17 PM.png)
-![](WeepingWhales/Screen Shot 2018-10-24 at 9.23.34 PM.png)
-![](WeepingWhales/Screen Shot 2018-10-24 at 9.23.54 PM.png)
-![](WeepingWhales/Screen Shot 2018-10-24 at 9.24.51 PM.png)
