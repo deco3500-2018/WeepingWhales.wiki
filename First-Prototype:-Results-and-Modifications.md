@@ -8,7 +8,7 @@ For the overall interface and design, 4 users also suggested that visuals may be
 
 For this round of user testing, we are focusing more on the visuals and the content as part of the message we want to deliver to our users. As a result, the major changes we made were:
 
-Reduce the amount of words and create images that match with the content
-Find more data that can be used to visualize the number of 360 billion and can be related to the users in some way for the comparison to be more effective 
-Tone down the color scheme to make it less colorful and less childlike
-Include visualization of interesting facts that will potentially motivate people to make a change
+- Reduce the amount of words and create images that match with the content
+- Find more data that can be used to visualize the number of 360 billion and can be related to the users in some way for the comparison to be more effective 
+- Tone down the color scheme to make it less colorful and less childlike
+- Include visualization of interesting facts that will potentially motivate people to make a change
