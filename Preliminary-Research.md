@@ -2,10 +2,10 @@
 
 Ten interviews were conducted with our friends from different countries with the age range from 17 - 35. The interview aims to find out people’s view of the plastic bag ban and their contribution to the environment, their habit of plastic bag usage and finally, their thoughts on visualising people’s contribution to the environment. We found that 2/3 of the participants have the habit of using reusable bags either before the ban or after the ban.  Interestingly, some of the reason of not using plastic bags are “the space under the sink is full” or “the plastic bags hurt my finger when I am taking a bus” or “carrying some many plastic bags don’t look good.”  However, when the participants use reusable bags because of an environmental reason, it’s always related to the marine life especially after they saw the images or video of dying and wounded marine animals.  When asked about how they think is their contribution to the environment.  Most people believe that merely personal effort is not helping much and it requires a collective effort to help make a bigger impact on the environment.  All they can do is trying to influence the people around in doing a similar behaviour.  After each interview, we also invited the participants to draw a picture of visualising people’s contribution to the environment.  4 participants drew things related to the marine life and 3 drew some metrics associated with the trees.  
 
-![](https://github.com/deco3500-2018/WeepingWhales/blob/master/IMG_6581.JPG)
-![](https://github.com/deco3500-2018/WeepingWhales/blob/master/IMG_6577.JPG)
-![](https://github.com/deco3500-2018/WeepingWhales/blob/master/IMG_6578.JPG)
-![](https://github.com/deco3500-2018/WeepingWhales/blob/master/IMG_6580.JPG)
+![](https://github.com/deco3500-2018/WeepingWhales/blob/master/Preliminary%20Research/IMG_6581.JPG))
+![](https://github.com/deco3500-2018/WeepingWhales/blob/master/Preliminary%20Research/IMG_6577.JPG))
+![](https://github.com/deco3500-2018/WeepingWhales/blob/master/Preliminary%20Research/IMG_6578.JPG))
+![](https://github.com/deco3500-2018/WeepingWhales/blob/master/Preliminary%20Research/IMG_6580.JPG))
 
 From the interview, we learnt that raising awareness and collective actions are essential.  
 We also discovered that we should visualise personal effort with a metric that people are familiar with and can relate.  In this way, people can understand better about the impact of their behaviour. We also decided to make a visualisation of things related to marine life since most people care about them and can easily connect plastic with plastic pollution and the marine environment.  
