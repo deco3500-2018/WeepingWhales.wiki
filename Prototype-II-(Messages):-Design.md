@@ -17,3 +17,15 @@ Below are the PowerPoint slides we showed to the participants:
 ![](https://github.com/deco3500-2018/WeepingWhales/blob/master/Screen%20Shot%202018-10-24%20at%209.23.34%20PM.png)
 ![]( https://github.com/deco3500-2018/WeepingWhales/blob/master/Screen%20Shot%202018-10-24%20at%209.23.54%20PM.png)
 ![](https://github.com/deco3500-2018/WeepingWhales/blob/master/Screen%20Shot%202018-10-24%20at%209.24.51%20PM.png)
+
+**References**
+
+Chakravarty R. (2018). The Great Pacific Garbage Patch [Image]. Retrieved from http://www.greenhumour.com/2018/04/the-great-pacific-garbage-patch.html
+
+Lang R. (2018). Ocean pollution is no laughing matter [Image]. Retrieved from https://www.mnn.com/earth-matters/animals/blogs/ocean-pollution-no-laughing-matter-comic-artist
+
+Plastic Bag Environmental Impact. (2018). Retrieved from https://conservingnow.com/plastic-bag-environmental-impact/
+
+Plastic Statistics. Retrieved from http://oceancrusaders.org/plastic-crusades/plastic-statistics/
+
+Pruett, S. (2018). California's Plasticus Bagus Bushus [Image]. Retrieved from https://www.themindfulword.org/2018/plastic-shopping-bags-cartoon/
